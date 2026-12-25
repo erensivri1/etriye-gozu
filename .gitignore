@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+calisma/
+*.npz
+.DS_Store
