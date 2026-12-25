@@ -1,0 +1,122 @@
+{
+ "assumptions": "Etriye G\u00f6z\u00fc \u2014 \u00f6n benzetim: tek g\u00f6r\u00fcnt\u00fc ile iki g\u00f6r\u00fcnt\u00fcl\u00fc 3B kanca a\u00e7\u0131s\u0131 \u00f6l\u00e7\u00fcm\u00fc.\n\nSoru: Kolon etriyesindeki kancan\u0131n b\u00fckme a\u00e7\u0131s\u0131 (90\u00b0 mi 135\u00b0 mi) tek bir foto\u011fraftan g\u00fcvenilir\nokunabilir mi? Ayn\u0131 anahtar nokta hatas\u0131yla iki g\u00f6r\u00fcnt\u00fcden \u00fc\u00e7genleme ne kazand\u0131r\u0131r?\n\nGeometri (kolon, d\u00fc\u015fey eksen z): kanca k\u00f6\u015fesi B, gelen kol \u00fczerinde A = B + 100 mm (kol y\u00f6n\u00fc),\nkanca ucu C = B + L * t. \u0130\u00e7 a\u00e7\u0131 \u2220ABC: 90\u00b0 kanca i\u00e7in 90\u00b0, 135\u00b0 kanca i\u00e7in 45\u00b0.\nB\u00fckme a\u00e7\u0131s\u0131 = 180\u00b0 - \u2220ABC. Kanca, kafesin \u00f6n k\u00f6\u015felerindeki ger\u00e7ek\u00e7i y\u00f6nlerde (0/90/180/270\u00b0 \u00b1 5\u00b0,\naynal\u0131) rastgele yerle\u015ftirilir.\nKamera: f = 2900 px (4032x3024, ~26 mm e\u015fde\u011fer ana kamera), kancaya 0,5\u20131,0 m yatay uzakl\u0131k,\ny\u00fcz normaline g\u00f6re \u00b120\u00b0 yatay sapma, kanca ile kamera aras\u0131nda -1,2\u2026+1,2 m y\u00fckseklik fark\u0131\n(3 m'lik kolon boyunca etriyeler). Kamera kancaya bakar (\u00b150 mm ni\u015fan hatas\u0131).\nEk taban y\u00f6ntem: tek g\u00f6r\u00fcnt\u00fc + bilinen poz + \"kanca yatay d\u00fczlemde\" varsay\u0131m\u0131yla d\u00fczleme geri izd\u00fc\u015f\u00fcm.\n\u0130kinci g\u00f6r\u00fcnt\u00fc: kanca \u00e7evresinde yatayda 15\u201330\u00b0 d\u00f6nd\u00fcr\u00fclm\u00fc\u015f konum; poz hatas\u0131 0,2\u00b0 ve 1 mm.\nAnahtar nokta (A, B, C) hatas\u0131: N(0, \u03c3) piksel, \u03c3 \u2208 {1, 2, 3, 5}.\nKarar e\u015fi\u011fi: b\u00fckme \u2265 112,5\u00b0 \u2192 \"135\u00b0 kabul\".\nKullan\u0131m: python3 -I kanca_acisi.py <\u00e7\u0131kt\u0131.json> [deneme_say\u0131s\u0131]\n",
+ "N": 20000,
+ "by_sigma": {
+  "1": {
+   "n_used": 20000,
+   "single_FA_90_as_135": 0.1158657664813344,
+   "single_FR_135_as_90": 0.11341659951651893,
+   "single_abs_err_mean": 17.15142174355862,
+   "single_abs_err_p95": 60.11370890145496,
+   "rect_FA_90_as_135": 0.002283558379666402,
+   "rect_FR_135_as_90": 0.0028203062046736503,
+   "rect_abs_err_mean": 1.095076712151807,
+   "two_FA_90_as_135": 0.0,
+   "two_FR_135_as_90": 0.0,
+   "two_abs_err_mean": 0.8979027811081116,
+   "two_abs_err_p95": 2.3970398407823463,
+   "two_len_abs_err_mean_mm": 1.1816120532553804,
+   "two_len_abs_err_p95_mm": 3.457027975324771
+  },
+  "2": {
+   "n_used": 20000,
+   "single_FA_90_as_135": 0.11632511632511633,
+   "single_FR_135_as_90": 0.11273866047075462,
+   "single_abs_err_mean": 17.09498931028153,
+   "single_abs_err_p95": 58.83782031003704,
+   "rect_FA_90_as_135": 0.005742005742005742,
+   "rect_FR_135_as_90": 0.004343873118496818,
+   "rect_abs_err_mean": 1.792883364284071,
+   "two_FA_90_as_135": 0.0,
+   "two_FR_135_as_90": 0.0,
+   "two_abs_err_mean": 1.681655276926154,
+   "two_abs_err_p95": 4.589402151064868,
+   "two_len_abs_err_mean_mm": 2.071412254755858,
+   "two_len_abs_err_p95_mm": 6.170461293152815
+  },
+  "3": {
+   "n_used": 20000,
+   "single_FA_90_as_135": 0.11626751465765676,
+   "single_FR_135_as_90": 0.10808090973130724,
+   "single_abs_err_mean": 17.054776939843624,
+   "single_abs_err_p95": 58.40542614126143,
+   "rect_FA_90_as_135": 0.008446785252906689,
+   "rect_FR_135_as_90": 0.0044278957431820466,
+   "rect_abs_err_mean": 2.4647639010901874,
+   "two_FA_90_as_135": 0.0,
+   "two_FR_135_as_90": 0.00010063399416322834,
+   "two_abs_err_mean": 2.484070788648997,
+   "two_abs_err_p95": 6.682711909238411,
+   "two_len_abs_err_mean_mm": 3.0289332459656144,
+   "two_len_abs_err_p95_mm": 9.032906509016785
+  },
+  "5": {
+   "n_used": 20000,
+   "single_FA_90_as_135": 0.11880988401412002,
+   "single_FR_135_as_90": 0.11849281110560238,
+   "single_abs_err_mean": 17.369839407047287,
+   "single_abs_err_p95": 59.4712023044191,
+   "rect_FA_90_as_135": 0.013716591023701463,
+   "rect_FR_135_as_90": 0.011403073872087258,
+   "rect_abs_err_mean": 3.764512275942434,
+   "two_FA_90_as_135": 0.002924861321230459,
+   "two_FR_135_as_90": 0.0013882002974714923,
+   "two_abs_err_mean": 3.9646386826204245,
+   "two_abs_err_p95": 10.655039656066728,
+   "two_len_abs_err_mean_mm": 4.944963122077456,
+   "two_len_abs_err_p95_mm": 14.678171316874774
+  }
+ },
+ "single_by_elev": {
+  "0-10": {
+   "n": 2180,
+   "single_FA": 0.4447415329768271,
+   "single_FR": 0.2674858223062382,
+   "single_abs_err_mean": 53.443977857561904,
+   "two_abs_err_mean": 1.2686665141777438,
+   "rect_FA": 0.05169340463458111,
+   "rect_abs_err_mean": 8.590635205626256,
+   "two_FA": 0.0
+  },
+  "10-20": {
+   "n": 2338,
+   "single_FA": 0.3502581755593804,
+   "single_FR": 0.27721088435374147,
+   "single_abs_err_mean": 31.52795175478604,
+   "two_abs_err_mean": 1.37563400011471,
+   "rect_FA": 0.0,
+   "rect_abs_err_mean": 1.5464167545565042,
+   "two_FA": 0.0
+  },
+  "20-30": {
+   "n": 2715,
+   "single_FA": 0.168983174835406,
+   "single_FR": 0.23590504451038577,
+   "single_abs_err_mean": 19.355918616121432,
+   "two_abs_err_mean": 1.4650594289732077,
+   "rect_FA": 0.0,
+   "rect_abs_err_mean": 1.0461113601119576,
+   "two_FA": 0.0
+  },
+  "30-45": {
+   "n": 5232,
+   "single_FA": 0.01441031475161168,
+   "single_FR": 0.07283236994219654,
+   "single_abs_err_mean": 11.366949644374447,
+   "two_abs_err_mean": 1.6615112379384638,
+   "rect_FA": 0.0,
+   "rect_abs_err_mean": 0.838451802132251,
+   "two_FA": 0.0
+  },
+  "45-70": {
+   "n": 7535,
+   "single_FA": 0.0,
+   "single_FR": 0.0,
+   "single_abs_err_mean": 5.262954703559272,
+   "two_abs_err_mean": 1.9881243661302068,
+   "rect_FA": 0.0,
+   "rect_abs_err_mean": 0.8344509613541032,
+   "two_FA": 0.0
+  }
+ }
+}
